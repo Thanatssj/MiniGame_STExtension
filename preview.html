@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MiniGame Extension Preview</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            background: radial-gradient(circle at 20% 15%, #e9eee8, transparent 34%), #dce3dc;
+            color: #34483c;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        }
+        .mg-preview-note {
+            width: min(620px, calc(100% - 40px));
+            margin: 11vh auto 0;
+            padding: 25px;
+            border: 1px solid rgba(255,255,255,.8);
+            border-radius: 20px;
+            background: rgba(255,255,255,.58);
+            box-shadow: 0 14px 40px rgba(45,66,51,.08);
+        }
+        .mg-preview-note h1 { margin: 0 0 8px; font-size: 25px; }
+        .mg-preview-note p { margin: 0; color: #68796d; line-height: 1.7; }
+        .mg-preview-note code { padding: 2px 5px; border-radius: 5px; background: #edf1eb; }
+    </style>
+</head>
+<body>
+    <main class="mg-preview-note">
+        <h1>MiniGame Extension · Preview</h1>
+        <p>นี่คือหน้า Preview สำหรับทดลองหน้าตาและตัวเกมโดยไม่ต้องเปิด SillyTavern ก่อน กดปุ่ม <code>Mini Games</code> ที่มุมขวาล่างเพื่อเริ่มทดลอง</p>
+    </main>
+    <script type="module" src="./index.js"></script>
+</body>
+</html>

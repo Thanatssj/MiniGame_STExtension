@@ -1,0 +1,9 @@
+{
+  "display_name": "MiniGame Extension",
+  "loading_order": 10,
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Your Name",
+  "version": "0.1.0",
+  "auto_update": true
+}
